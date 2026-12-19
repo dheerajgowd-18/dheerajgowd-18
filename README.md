@@ -20,10 +20,6 @@ LangGraph · FastAPI · SQLite checkpoints · LangSmith
 Benchmark of prompt-injection attacks on an LLM security analyst, with a 3-tier defense that blocked all direct injections at a +1.67% false-positive cost.\
 Python · Groq · ChromaDB · CICIDS2017
 
-**[RecoveryOS](https://github.com/dheerajgowd-18/recoveryOS)**\
-AI agent for failed subscription payments that picks recovery actions under explicit policy rules — built for the Razorpay AI Buildathon 2026.\
-Python · FastAPI · Groq
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/yaramala-dheeraj-gowd/) · [Email](mailto:dheerajgowd6@gmail.com)
